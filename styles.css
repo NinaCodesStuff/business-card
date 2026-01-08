@@ -1,0 +1,27 @@
+body {
+    margin: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 20px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #c9ada7;
+    color: #291528;
+    border-bottom: 8px solid #5d2e46;
+    border-radius: 20px;
+        
+}
+
+.card p {
+    font-style: italic;
+}
